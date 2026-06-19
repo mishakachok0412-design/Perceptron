@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.523,C:\Work\Delphi12\Perceptron.dproj=C:\Work\Delphi12\Project1.dproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.490,=C:\Work\Delphi12\Unit2.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.767,C:\Work\Delphi12\Unit2.pas=C:\Work\Delphi12\Per_NeuralNet.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.383,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.322,C:\Work\Delphi12\Trainer.pas=C:\Work\Delphi12\Per_Trainer.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.858,C:\Work\Delphi12\Per_Main.dfm=C:\Work\Delphi12\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.858,C:\Work\Delphi12\Per_Main.pas=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.130,C:\Work\Delphi12\Unit3.pas=C:\Work\Delphi12\Trainer.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.685,=C:\Work\Delphi12\Unit3.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.784,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.343,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.285,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.313,C:\Work\Delphi12\Per_WeightsIO.pas=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.392,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.109,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.696,C:\Work\Delphi12\Unit1.pas=C:\Work\Delphi12\Per_Matrix.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.143,C:\Work\Delphi12\Unit1.pas=C:\Work\Delphi12\Per_DataSetLoader.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.857,C:\Work\Delphi12\Unit1.pas=C:\Work\Delphi12\Per_Activations.pas</Transaction>
+  </Transactions>
+</BorlandProject>
